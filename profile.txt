@@ -1,0 +1,3 @@
+name:vismay
+usn:4JN25ISO69
+sem:3
